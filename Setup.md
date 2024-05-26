@@ -1,4 +1,3 @@
-remote-veadotube is a system that allows you to control veadotube running on your computer from your smartphone.
 
 # Setup
 - Connect your PC and smartphone to the same local WiFi network
@@ -11,7 +10,6 @@ remote-veadotube is a system that allows you to control veadotube running on you
 - On your smartphone, go to http://remote-veadotube.satetsu888.com/
 
 ![image](https://github.com/satetsu888/remote-veadotube/assets/941296/fadf91ee-c124-49ee-96c9-6a56abf9965a)
-
 
 
 - Enter the local IP address you just found as the host, and the number after the colon in veadotube's `serving at` setting as the port
