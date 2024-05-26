@@ -1,5 +1,3 @@
-# Remote-veadotbe Wiki!
-
 remote-veadotube is a system that allows you to control veadotube running on your computer from your smartphone.
 
 # Setup
